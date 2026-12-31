@@ -1,7 +1,7 @@
 # Solar-Powered Portable Power Bank
 
 **Project type:** Undergraduate coursework / experimental prototype  
-**Course:** ESE 3202 (as identified in the supplied report)  
+**Course:** ESE 3202 
 **Area:** Solar Energy & Applications
 
 ## Overview
@@ -52,8 +52,5 @@ Solar-Powered-Portable-Power-Bank/
 
 The report includes sunlight observations over three days, light-intensity readings, battery-percentage observations, circuit output voltage/current readings, and a cost estimate. The report identifies a lux meter for light measurement and the Ampere application for voltage/current observations.
 
-## Notes on the source material
-
-The original coursework report is retained in ODT format. The photographs have been renamed for clarity and grouped by purpose; their image content has not been edited. Numerical values, calculations, conclusions, and wording in the report have not been independently corrected or revalidated in this repository preparation.
 
 For the complete methodology, tables, calculations, discussion, and references, see `report/Lab-Report-ESE3202.odt`.
